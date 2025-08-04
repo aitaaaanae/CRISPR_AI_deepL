@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: gene_interaction_gnn
+Version: 1.0.0
+Summary: Gene interaction discovery using Graph Neural Networks
+Author: Gene Interaction Analysis Team
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Requires-Python: >=3.7
+Requires-Dist: torch>=1.9.0
+Requires-Dist: torch-geometric>=2.0.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: numpy>=1.20.0
+Requires-Dist: scikit-learn>=1.0.0
+Requires-Dist: networkx>=2.6.0
+Requires-Dist: matplotlib>=3.5.0
+Requires-Dist: seaborn>=0.11.0
+Requires-Dist: requests>=2.25.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+A comprehensive toolkit for discovering gene interactions from CRISPR screening data using Graph Neural Networks with prior biological knowledge integration.
